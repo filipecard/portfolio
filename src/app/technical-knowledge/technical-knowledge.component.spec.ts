@@ -1,3 +1,4 @@
+import { CommonModule } from '@angular/common';
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 
 import { TechnicalKnowledgeComponent } from './technical-knowledge.component';
@@ -8,7 +9,8 @@ describe('TechnicalKnowledgeComponent', () => {
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      declarations: [ TechnicalKnowledgeComponent ]
+      declarations: [ TechnicalKnowledgeComponent ],
+      imports: [ CommonModule ]
     })
     .compileComponents();
 
